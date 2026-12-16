@@ -641,34 +641,42 @@
                         </div>
                     </form>
 
-                   <div id="royal-pass-container" class="hidden max-w-lg mx-auto pt-4">
+                    <!-- BILHETE DE CONFIRMAÇÃO RESPONSIVO -->
+                    <div id="royal-pass-container" class="hidden max-w-lg mx-auto pt-4">
                         <div class="rounded-2xl p-1 bg-gradient-to-r from-ouro-200 via-ouro-400 to-ouro-500 shadow-2xl">
-                            <div class="rounded-xl bg-bordo-950 text-pergaminho-100 p-5 sm:p-6 relative overflow-hidden">
-                                <!-- Recortes laterais estilo bilhete -->
-                                <div class="absolute top-1/2 -left-3 w-6 h-6 rounded-full bg-pergaminho-100 -translate-y-1/2"></div>
-                                <div class="absolute top-1/2 -right-3 w-6 h-6 rounded-full bg-pergaminho-100 -translate-y-1/2"></div>
-
-                                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-dashed border-ouro-400/40 pb-4">
-                                    <div class="text-center sm:text-left space-y-1">
-                                        <span class="font-sans text-[10px] tracking-[0.25em] uppercase text-ouro-300 font-semibold block">
+                            <div class="rounded-xl bg-bordo-950 text-pergaminho-100 px-5 py-6 sm:p-6 relative overflow-hidden">
+                                
+                                <!-- Parte superior: selo em cima no celular, à direita no notebook -->
+                                <div class="flex flex-col-reverse sm:flex-row items-center justify-between gap-3.5 sm:gap-4 pb-5">
+                                    <div class="text-center sm:text-left space-y-1.5 min-w-0">
+                                        <span class="font-sans text-[10px] tracking-[0.22em] uppercase text-ouro-300 font-semibold block">
                                             Confirmação Registrada • 15 Anos
                                         </span>
-                                        <h3 id="pass-guest-name" class="font-sans text-xl sm:text-2xl font-bold text-ouro-100"></h3>
+                                        <h3 id="pass-guest-name" class="font-sans text-xl sm:text-2xl font-bold text-ouro-100 break-words leading-tight"></h3>
                                         <p id="pass-guest-details" class="font-sans text-xs font-semibold uppercase tracking-wider text-ouro-300"></p>
-                                        <p id="feedback-message" class="font-serif italic text-base text-pergaminho-100/90 leading-snug pt-1"></p>
+                                        <p id="feedback-message" class="font-serif italic text-base sm:text-lg text-pergaminho-100/90 leading-snug pt-1"></p>
                                     </div>
 
-                                    <!-- Selo dourado no lugar do QR Code -->
-                                    <div class="w-16 h-16 rounded-xl bg-bordo-900/90 border border-ouro-400/70 flex flex-col items-center justify-center shrink-0 shadow-inner">
-                                        <i id="feedback-icon" class="fa-solid fa-crown text-ouro-300 text-xl"></i>
-                                        <span class="font-royal text-[9px] tracking-widest uppercase text-ouro-200 mt-1">M • XV</span>
+                                    <!-- Selo dourado -->
+                                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full sm:rounded-xl bg-bordo-900/95 border border-ouro-400/80 flex flex-col items-center justify-center shrink-0 shadow-md">
+                                        <i id="feedback-icon" class="fa-solid fa-crown text-ouro-300 text-lg sm:text-xl"></i>
+                                        <span class="font-royal text-[8px] sm:text-[9px] tracking-widest uppercase text-ouro-200 mt-0.5 sm:mt-1">M • XV</span>
                                     </div>
                                 </div>
 
-                                <div class="pt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] font-sans font-medium text-ouro-300">
+                                <!-- Linha pontilhada com recortes alinhados exatamente na emenda -->
+                                <div class="relative flex items-center my-1">
+                                    <span class="w-6 h-6 rounded-full bg-pergaminho-100 -ml-8 shrink-0"></span>
+                                    <div class="w-full border-t border-dashed border-ouro-400/45"></div>
+                                    <span class="w-6 h-6 rounded-full bg-pergaminho-100 -mr-8 shrink-0"></span>
+                                </div>
+
+                                <!-- Rodapé do bilhete -->
+                                <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-1.5 sm:gap-2 text-[11px] font-sans font-medium text-ouro-300 text-center">
                                     <span>19/02/2027 • 20:30</span>
+                                    <span class="hidden sm:inline text-ouro-400/50">•</span>
                                     <span>Maison Givanchyr</span>
-                                    <span class="text-ouro-200 font-semibold">Com carinho, Malu</span>
+                                    <span class="text-ouro-200 font-semibold pt-1 sm:pt-0">Com carinho, Malu</span>
                                 </div>
                             </div>
                         </div>
