@@ -1,0 +1,145 @@
+:root {
+    --bordo-deep: #3A070D;
+    --bordo-mid: #590B14;
+    --rubi: #7A111E;
+    --pergaminho-light: #F6EBD5;
+    --pergaminho-dark: #E8D5B0;
+    --ouro: #D4AF37;
+    --ouro-brilho: #F3D97E;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+    background-color: var(--bordo-deep);
+    color: var(--pergaminho-light);
+}
+
+/* Fundo Veludo Bordô Real com Textura Sutil */
+.velvet-bg {
+    background-color: #3A070D;
+    background-image:
+        radial-gradient(circle at 50% 15%, rgba(122, 17, 30, 0.55) 0%, rgba(58, 7, 13, 0.92) 65%, #230307 100%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.012) 0px, rgba(255, 255, 255, 0.012) 1px, transparent 1px, transparent 6px);
+}
+
+/* Superfície Livro Iluminado / Pergaminho Creme Dourado */
+.illuminated-page {
+    background-color: #F6EBD5;
+    background-image:
+        radial-gradient(circle at 50% 35%, rgba(252, 248, 240, 0.92) 0%, rgba(246, 235, 213, 0.96) 55%, rgba(232, 213, 176, 0.98) 100%),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)' opacity='0.05'/%3E%3C/svg%3E");
+    color: #2B1814;
+    box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(212, 175, 55, 0.55);
+}
+
+/* Efeito Ouro Metálico Animado nos Títulos */
+@keyframes goldShimmer {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.gold-shimmer-text {
+    background: linear-gradient(120deg, #8A6208 0%, #D4AF37 25%, #F3D97E 50%, #B58918 75%, #8A6208 100%);
+    background-size: 220% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: goldShimmer 6s ease-in-out infinite;
+    display: inline-block;
+    line-height: 1.45;
+    padding-top: 0.35em;
+    padding-bottom: 0.15em;
+    padding-left: 0.15em;
+    padding-right: 0.15em;
+    overflow: visible;
+}
+
+.gold-shimmer-light {
+    background: linear-gradient(120deg, #D4AF37 0%, #FBF3D5 30%, #F3D97E 55%, #D4AF37 85%, #FBF3D5 100%);
+    background-size: 220% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: goldShimmer 5.5s ease-in-out infinite;
+    display: inline-block;
+    line-height: 1.45;
+    padding-top: 0.35em;
+    padding-bottom: 0.15em;
+    padding-left: 0.15em;
+    padding-right: 0.15em;
+    overflow: visible;
+}
+
+/* Portal de Cortinas Douradas / Veludo */
+#royal-portal {
+    transition: opacity 1s ease, visibility 1s ease;
+}
+.curtain-left, .curtain-right {
+    transition: transform 1.25s cubic-bezier(0.77, 0, 0.175, 1);
+}
+#royal-portal.open .curtain-left {
+    transform: translateX(-102%);
+}
+#royal-portal.open .curtain-right {
+    transform: translateX(102%);
+}
+#royal-portal.open .portal-center {
+    opacity: 0;
+    transform: scale(1.12);
+    transition: opacity 0.6s ease, transform 0.7s ease;
+}
+#royal-portal.open {
+    pointer-events: none;
+}
+
+/* Botão Magnético com Brilho Dourado */
+.magnetic-btn {
+    background: linear-gradient(135deg, #F3D97E 0%, #D4AF37 50%, #AA8214 100%);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), 0 0 20px rgba(212, 175, 55, 0.45);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+.magnetic-btn:hover {
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.65), 0 0 32px rgba(243, 217, 126, 0.8);
+}
+
+/* Dock Flutuante Estilo Cristal & Ouro */
+.crystal-dock {
+    background: rgba(35, 3, 7, 0.82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(243, 217, 126, 0.25);
+}
+
+.dock-item.active {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.28), rgba(122, 17, 30, 0.5));
+    color: #F3D97E;
+    border-color: rgba(243, 217, 126, 0.6);
+}
+
+/* Efeito Tilt 3D nas Fotos */
+.tilt-frame {
+    transform-style: preserve-3d;
+    transition: transform 0.25s ease-out, box-shadow 0.35s ease;
+}
+
+/* Animação Reveal Suave */
+.chapter-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.chapter-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Canvas Poeira de Ouro */
+#stardust-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 35;
+}

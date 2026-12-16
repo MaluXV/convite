@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malu • 15 Anos | Convite Oficial</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Seu CSS separado -->
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bordo: {
+                            950: '#230307',
+                            900: '#3A070D',
+                            800: '#590B14',
+                            700: '#7A111E',
+                        },
+                        pergaminho: {
+                            50: '#FCF8F0',
+                            100: '#F6EBD5',
+                            200: '#E8D5B0',
+                            300: '#D5BC8C',
+                        },
+                        ouro: {
+                            100: '#FBF3D5',
+                            200: '#F3D97E',
+                            300: '#E5C158',
+                            400: '#D4AF37',
+                            500: '#AA8214',
+                            600: '#7C5B08',
+                        },
+                        tinta: '#2B1814'
+                    },
+                    fontFamily: {
+                        script: ['"Great Vibes"', 'cursive'],
+                        decorative: ['"Cinzel Decorative"', 'serif'],
+                        royal: ['"Cinzel"', 'serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="velvet-bg antialiased selection:bg-ouro-400 selection:text-bordo-950 pb-28">
+
+    <!-- Poeira Estelar / Pó de Ouro -->
+    <canvas id="stardust-canvas"></canvas>
+
+    <!-- =====================================================================
+         TELA DE ABERTURA: PORTAL REAL INTERATIVO
+    ====================================================================== -->
+    <div id="royal-portal" class="fixed inset-0 z-40 flex items-center justify-center overflow-hidden">
+        <div class="curtain-left absolute inset-y-0 left-0 w-1/2 velvet-bg border-r border-ouro-400/40 shadow-[10px_0_40px_rgba(0,0,0,0.85)]"></div>
+        <div class="curtain-right absolute inset-y-0 right-0 w-1/2 velvet-bg border-l border-ouro-400/40 shadow-[-10px_0_40px_rgba(0,0,0,0.85)]"></div>
+
+        <div class="portal-center relative z-10 max-w-md w-full px-6 text-center flex flex-col items-center">
+            <div class="relative w-52 h-52 sm:w-60 sm:h-60 flex items-center justify-center mb-6">
+                <svg viewBox="0 0 240 240" class="w-full h-full drop-shadow-[0_10px_25px_rgba(0,0,0,0.85)]" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="royalGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#FBF3D5"/>
+                            <stop offset="35%" stop-color="#D4AF37"/>
+                            <stop offset="70%" stop-color="#F3D97E"/>
+                            <stop offset="100%" stop-color="#9A720D"/>
+                        </linearGradient>
+                    </defs>
+                    <polygon points="120,10 198,42 230,120 198,198 120,230 42,198 10,120 42,42" stroke="url(#royalGoldGrad)" stroke-width="1.5" opacity="0.8"/>
+                    <polygon points="120,22 218,120 120,218 22,120" stroke="url(#royalGoldGrad)" stroke-width="1.2" opacity="0.65"/>
+                    <circle cx="120" cy="120" r="78" stroke="url(#royalGoldGrad)" stroke-width="2"/>
+                    <circle cx="120" cy="120" r="71" stroke="url(#royalGoldGrad)" stroke-width="0.8" stroke-dasharray="3 3"/>
+                    <path d="M104 56L110 46L120 53L130 46L136 56H104Z" fill="url(#royalGoldGrad)"/>
+                    <circle cx="120" cy="10" r="3" fill="url(#royalGoldGrad)"/>
+                    <circle cx="120" cy="230" r="3" fill="url(#royalGoldGrad)"/>
+                    <circle cx="10" cy="120" r="3" fill="url(#royalGoldGrad)"/>
+                    <circle cx="230" cy="120" r="3" fill="url(#royalGoldGrad)"/>
+                </svg>
+
+                <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none select-none">
+                    <span class="font-script text-6xl sm:text-7xl gold-shimmer-light !pt-3 !pb-1 !px-5 !leading-[1.15]">M</span>
+                    <span class="font-royal text-[10px] sm:text-[11px] tracking-[0.28em] text-ouro-200 font-semibold -mt-1 pl-[0.28em]">
+                        XV ANOS
+                    </span>
+                </div>
+            </div>
+
+            <p class="font-royal text-xs tracking-[0.3em] uppercase text-ouro-300/90 mb-2">
+                Edição Exclusiva • 19.02.2027
+            </p>
+            <h1 class="font-serif italic text-2xl sm:text-3xl text-pergaminho-100 mb-8">
+                Uma noite escrita em ouro e sonhos
+            </h1>
+
+            <div class="p-2">
+                <button id="magnetic-open-btn" onclick="enterRoyalGallery()"
+                        class="magnetic-btn px-8 py-4 rounded-full text-bordo-950 font-royal text-xs sm:text-sm font-bold tracking-[0.25em] uppercase flex items-center gap-3 cursor-pointer">
+                    <i class="fa-solid fa-key text-bordo-900"></i>
+                    <span>Abrir Convite</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         DOCK DE NAVEGAÇÃO FLUTUANTE
+    ====================================================================== -->
+    <nav aria-label="Navegação por seções"
+         class="fixed bottom-4 left-1/2 -translate-x-1/2 z-30 w-[94%] max-w-md crystal-dock rounded-full px-2 py-1.5">
+        <ul class="grid grid-cols-5 gap-1 text-center">
+            <li>
+                <a href="#cap-inicio" data-nav="cap-inicio"
+                   class="dock-item active flex flex-col items-center justify-center py-2 px-1 rounded-full border border-transparent text-pergaminho-200/80 hover:text-ouro-200 transition">
+                    <i class="fa-solid fa-crown text-sm mb-0.5"></i>
+                    <span class="text-[10px] font-royal tracking-wider">Início</span>
+                </a>
+            </li>
+            <li>
+                <a href="#cap-fotos" data-nav="cap-fotos"
+                   class="dock-item flex flex-col items-center justify-center py-2 px-1 rounded-full border border-transparent text-pergaminho-200/80 hover:text-ouro-200 transition">
+                    <i class="fa-solid fa-camera-retro text-sm mb-0.5"></i>
+                    <span class="text-[10px] font-royal tracking-wider">Fotos</span>
+                </a>
+            </li>
+            <li>
+                <a href="#cap-evento" data-nav="cap-evento"
+                   class="dock-item flex flex-col items-center justify-center py-2 px-1 rounded-full border border-transparent text-pergaminho-200/80 hover:text-ouro-200 transition">
+                    <i class="fa-regular fa-calendar text-sm mb-0.5"></i>
+                    <span class="text-[10px] font-royal tracking-wider">Evento</span>
+                </a>
+            </li>
+            <li>
+                <a href="#cap-presentes" data-nav="cap-presentes"
+                   class="dock-item flex flex-col items-center justify-center py-2 px-1 rounded-full border border-transparent text-pergaminho-200/80 hover:text-ouro-200 transition">
+                    <i class="fa-solid fa-gift text-sm mb-0.5"></i>
+                    <span class="text-[10px] font-royal tracking-wider">Presentes</span>
+                </a>
+            </li>
+            <li>
+                <a href="#cap-presenca" data-nav="cap-presenca"
+                   class="dock-item flex flex-col items-center justify-center py-2 px-1 rounded-full border border-transparent text-pergaminho-200/80 hover:text-ouro-200 transition">
+                    <i class="fa-solid fa-feather-pointed text-sm mb-0.5"></i>
+                    <span class="text-[10px] font-royal tracking-wider">Presença</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- =====================================================================
+         CONTEÚDO PRINCIPAL
+    ====================================================================== -->
+    <main class="relative z-10 max-w-3xl mx-auto px-4 pt-14 sm:pt-16 space-y-14 sm:space-y-20">
+
+        <!-- ABERTURA & BÊNÇÃO -->
+        <section id="cap-inicio" class="scroll-mt-8 chapter-reveal">
+            <div class="illuminated-page rounded-3xl p-4 sm:p-8 relative overflow-hidden">
+                
+                <svg class="absolute top-3 left-3 w-14 h-14 text-ouro-500 opacity-75 pointer-events-none" viewBox="0 0 64 64" fill="none">
+                    <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="currentColor" stroke-width="1"/>
+                    <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                </svg>
+                <svg class="absolute top-3 right-3 w-14 h-14 text-ouro-500 opacity-75 pointer-events-none rotate-90" viewBox="0 0 64 64" fill="none">
+                    <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="currentColor" stroke-width="1"/>
+                    <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                </svg>
+                <svg class="absolute bottom-3 left-3 w-14 h-14 text-ouro-500 opacity-75 pointer-events-none -rotate-90" viewBox="0 0 64 64" fill="none">
+                    <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="currentColor" stroke-width="1"/>
+                    <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                </svg>
+                <svg class="absolute bottom-3 right-3 w-14 h-14 text-ouro-500 opacity-75 pointer-events-none rotate-180" viewBox="0 0 64 64" fill="none">
+                    <path d="M4 60V16C4 9.37258 9.37258 4 16 4H60" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M12 52V20C12 15.5817 15.5817 12 20 12H52" stroke="currentColor" stroke-width="1"/>
+                    <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                </svg>
+
+                <div class="border border-ouro-500/35 rounded-2xl px-5 py-8 sm:px-10 sm:py-12 text-center space-y-6 overflow-visible">
+                    <div class="pt-2 pb-1 overflow-visible">
+                        <h1 class="font-script text-8xl sm:text-9xl gold-shimmer-text drop-shadow-sm">
+                            Malu
+                        </h1>
+                        <p class="font-decorative text-sm sm:text-base tracking-[0.35em] text-bordo-800 font-bold -mt-2">
+                            15 ANOS
+                        </p>
+                    </div>
+
+                    <div class="flex items-center justify-center gap-3">
+                        <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-transparent to-ouro-500"></span>
+                        <i class="fa-solid fa-crown text-ouro-500 text-sm"></i>
+                        <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-transparent to-ouro-500"></span>
+                    </div>
+
+                    <div class="max-w-xl mx-auto space-y-4">
+                        <blockquote class="bg-pergaminho-50/75 border-y border-ouro-500/35 py-4 px-4 rounded-xl">
+                            <p class="font-serif italic text-xl sm:text-2xl text-bordo-800 font-semibold leading-relaxed">
+                                “Grandes coisas fez o Senhor por nós, e por isso estamos alegres.”
+                            </p>
+                            <cite class="not-italic font-royal text-xs tracking-[0.25em] uppercase text-ouro-600 font-bold block mt-1.5">
+                                Salmos 126:3
+                            </cite>
+                        </blockquote>
+
+                        <p class="font-serif text-lg sm:text-xl text-tinta leading-relaxed">
+                            Com o coração cheio de alegria e gratidão a Deus, <strong class="text-bordo-800 font-bold">Malu</strong>, seus pais, 
+                            <strong class="text-bordo-800 font-bold">Luiz Mário Azeredo</strong> e <strong class="text-bordo-800 font-bold">Luciana Moreira</strong>, 
+                            e seu irmão <strong class="text-bordo-800 font-bold">Pedro</strong> convidam você para celebrar seus 15 anos e compartilhar a beleza de um momento tão especial em sua vida.
+                        </p>
+                    </div>
+
+                    <div class="pt-4">
+                        <p class="font-royal text-[11px] tracking-[0.28em] uppercase text-ouro-600 font-bold mb-4">
+                            Contagem Regressiva
+                        </p>
+                        <div id="countdown-grid" class="grid grid-cols-4 gap-2.5 sm:gap-5 max-w-md mx-auto">
+                            <div class="aspect-square rounded-full bg-gradient-to-b from-bordo-800 to-bordo-950 border-2 border-ouro-400 shadow-lg flex flex-col items-center justify-center p-1">
+                                <span id="med-days" class="font-royal text-xl sm:text-3xl font-bold text-ouro-200 leading-none">00</span>
+                                <span class="font-royal text-[9px] sm:text-[10px] tracking-widest uppercase text-pergaminho-200/80 mt-1">Dias</span>
+                            </div>
+                            <div class="aspect-square rounded-full bg-gradient-to-b from-bordo-800 to-bordo-950 border-2 border-ouro-400 shadow-lg flex flex-col items-center justify-center p-1">
+                                <span id="med-hours" class="font-royal text-xl sm:text-3xl font-bold text-ouro-200 leading-none">00</span>
+                                <span class="font-royal text-[9px] sm:text-[10px] tracking-widest uppercase text-pergaminho-200/80 mt-1">Horas</span>
+                            </div>
+                            <div class="aspect-square rounded-full bg-gradient-to-b from-bordo-800 to-bordo-950 border-2 border-ouro-400 shadow-lg flex flex-col items-center justify-center p-1">
+                                <span id="med-mins" class="font-royal text-xl sm:text-3xl font-bold text-ouro-200 leading-none">00</span>
+                                <span class="font-royal text-[9px] sm:text-[10px] tracking-widest uppercase text-pergaminho-200/80 mt-1">Min</span>
+                            </div>
+                            <div class="aspect-square rounded-full bg-gradient-to-b from-bordo-800 to-bordo-950 border-2 border-ouro-400 shadow-lg flex flex-col items-center justify-center p-1">
+                                <span id="med-secs" class="font-royal text-xl sm:text-3xl font-bold text-ouro-200 leading-none">00</span>
+                                <span class="font-royal text-[9px] sm:text-[10px] tracking-widest uppercase text-pergaminho-200/80 mt-1">Seg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      <!-- ENSAIO DA DEBUTANTE -->
+        <section id="cap-fotos" class="scroll-mt-8 chapter-reveal space-y-6 overflow-visible">
+            <div class="text-center space-y-1 overflow-visible">
+                <h2 class="font-script text-5xl sm:text-6xl gold-shimmer-light">Ensaio da Debutante</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 items-center">
+                <div class="tilt-frame group relative rounded-2xl p-2.5 bg-gradient-to-br from-ouro-200 via-ouro-400 to-ouro-600 shadow-2xl cursor-pointer"
+                     onmousemove="handleTilt(event, this)" onmouseleave="resetTilt(this)"
+                     onclick="openLightbox('gallery-img-1')">
+                    <div class="relative overflow-hidden rounded-xl bg-bordo-950 aspect-[3/4]">
+                        <img id="gallery-img-1"
+                             src="img/gallery-img-1.jpg"
+                             alt="Malu 15 Anos"
+                             class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
+                    </div>
+                </div>
+
+                <div class="tilt-frame group relative rounded-2xl p-2.5 bg-gradient-to-br from-ouro-200 via-ouro-400 to-ouro-600 shadow-2xl cursor-pointer"
+                     onmousemove="handleTilt(event, this)" onmouseleave="resetTilt(this)"
+                     onclick="openLightbox('gallery-img-2')">
+                    <div class="relative overflow-hidden rounded-xl bg-bordo-950 aspect-[3/4]">
+                        <img id="gallery-img-2"
+                             src="img/gallery-img-2.jpg"
+                             alt="Malu 15 Anos"
+                             class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERIMÔNIA & RECEPÇÃO -->
+        <section id="cap-evento" class="scroll-mt-8 chapter-reveal">
+            <div class="illuminated-page rounded-3xl p-4 sm:p-8 overflow-visible">
+                <div class="border border-ouro-500/35 rounded-2xl px-5 py-8 sm:px-9 sm:py-10 space-y-8 overflow-visible">
+                    <div class="text-center overflow-visible">
+                        <h2 class="font-script text-5xl sm:text-6xl gold-shimmer-text">Cerimônia & Recepção</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                        <div class="bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex items-center gap-4 shadow-sm">
+                            <div class="w-12 h-12 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center shrink-0 shadow">
+                                <i class="fa-regular fa-calendar-check text-lg"></i>
+                            </div>
+                            <div>
+                                <span class="font-sans text-[11px] tracking-[0.18em] uppercase text-ouro-600 font-semibold block">Data</span>
+                                <h3 class="font-sans text-xl sm:text-2xl font-semibold text-bordo-900 tracking-tight mt-0.5">19 de Fevereiro de 2027</h3>
+                                <p class="font-sans text-xs text-tinta/75 font-medium mt-0.5">Sexta-feira</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex items-center gap-4 shadow-sm">
+                            <div class="w-12 h-12 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center shrink-0 shadow">
+                                <i class="fa-regular fa-clock text-lg"></i>
+                            </div>
+                            <div>
+                                <span class="font-sans text-[11px] tracking-[0.18em] uppercase text-ouro-600 font-semibold block">Horário</span>
+                                <h3 class="font-sans text-2xl sm:text-3xl font-semibold text-bordo-900 tracking-tight mt-0.5">20:30</h3>
+                                <p class="font-sans text-xs text-tinta/75 font-medium mt-0.5">Início da celebração</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4 shadow-sm sm:col-span-2">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center shrink-0 shadow">
+                                        <i class="fa-solid fa-location-dot text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <span class="font-sans text-[11px] tracking-[0.18em] uppercase text-ouro-600 font-semibold block">Local da Comemoração</span>
+                                        <h3 class="font-sans text-xl sm:text-2xl font-semibold text-bordo-900 tracking-tight mt-0.5">Maison Givanchyr</h3>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-wrap gap-2">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=Maison+Givanchyr"
+                                       target="_blank" rel="noopener noreferrer"
+                                       class="flex-1 sm:flex-none py-2.5 px-4 rounded-xl bg-bordo-900 hover:bg-bordo-800 text-ouro-200 font-sans text-xs tracking-wider uppercase font-semibold transition flex items-center justify-center gap-2 shadow">
+                                        <i class="fa-solid fa-map-location-dot"></i>
+                                        <span>Ver no Mapa</span>
+                                    </a>
+                                    <button onclick="copyVenueName()"
+                                            class="flex-1 sm:flex-none py-2.5 px-4 rounded-xl bg-pergaminho-200 hover:bg-pergaminho-300 text-bordo-900 border border-ouro-500/50 font-sans text-xs tracking-wider uppercase font-semibold transition flex items-center justify-center gap-2 cursor-pointer">
+                                        <i class="fa-regular fa-copy"></i>
+                                        <span id="copy-venue-label">Copiar Local</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-gradient-to-br from-bordo-950 via-bordo-900 to-bordo-800 text-pergaminho-100 p-6 sm:p-7 border-2 border-ouro-400 shadow-xl space-y-5">
+                        <div class="flex items-center gap-3 border-b border-ouro-400/30 pb-4">
+                            <span class="w-10 h-10 rounded-full bg-ouro-400/20 border border-ouro-400 flex items-center justify-center text-ouro-300 shrink-0">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </span>
+                            <div>
+                                <span class="font-sans text-[11px] tracking-[0.2em] uppercase text-ouro-300 font-semibold block">Dress Code</span>
+                                <h3 class="font-sans text-lg sm:text-xl font-semibold text-pergaminho-50">Traje: Social completo</h3>
+                            </div>
+                        </div>
+
+                        <div class="bg-bordo-950/65 border border-ouro-400/45 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+                            <div class="flex items-center justify-center gap-3 shrink-0">
+                                <div class="flex flex-col items-center">
+                                    <span class="w-11 h-11 rounded-full border-2 border-pergaminho-100 shadow-lg block"
+                                          style="background: radial-gradient(circle at 30% 30%, #B91C1C, #7F1D1D);"></span>
+                                    <span class="text-[10px] font-sans font-semibold uppercase tracking-wider text-ouro-200 mt-1">Vermelho</span>
+                                </div>
+                                <div class="flex flex-col items-center">
+                                    <span class="w-11 h-11 rounded-full border-2 border-pergaminho-100 shadow-lg block"
+                                          style="background: radial-gradient(circle at 30% 30%, #F3D97E, #B48312);"></span>
+                                    <span class="text-[10px] font-sans font-semibold uppercase tracking-wider text-ouro-200 mt-1">Dourado</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-1">
+                                <span class="font-sans text-[11px] tracking-[0.2em] uppercase text-ouro-300 font-bold block">
+                                    Etiqueta de Cores
+                                </span>
+                                <p class="font-serif italic text-lg sm:text-xl text-pergaminho-50 leading-snug">
+                                    Cor exclusiva da debutante: <strong class="text-ouro-300 not-italic">Vermelho e dourado</strong> — pedimos gentilmente que evitem essas cores para que sejam exclusivas da aniversariante.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUGESTÕES DE PRESENTES -->
+        <section id="cap-presentes" class="scroll-mt-8 chapter-reveal">
+            <div class="illuminated-page rounded-3xl p-4 sm:p-8 overflow-visible">
+                <div class="border border-ouro-500/35 rounded-2xl px-5 py-8 sm:px-9 sm:py-10 space-y-6 overflow-visible">
+                    <div class="text-center space-y-2 max-w-xl mx-auto overflow-visible">
+                        <h2 class="font-script text-5xl sm:text-6xl gold-shimmer-text">Sugestões de Presentes</h2>
+                        <p class="font-serif italic text-lg sm:text-xl text-tinta leading-relaxed">
+                            “Sua presença é o melhor presente, caso queira presentear seguem algumas sugestões.”
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                        <!-- 1. ROUPAS -->
+                        <article data-gift-cat="roupas" class="gift-item-card bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4 shadow-sm">
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between border-b border-ouro-500/25 pb-2.5">
+                                    <div class="flex items-center gap-2.5">
+                                        <span class="w-9 h-9 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center text-sm">
+                                            <i class="fa-solid fa-shirt"></i>
+                                        </span>
+                                        <h3 class="font-royal text-base font-bold text-bordo-900 uppercase tracking-wider">Roupas</h3>
+                                    </div>
+                                    <button onclick="toggleFavoriteGift('roupas', this)" aria-label="Favoritar ideia Roupas"
+                                            class="fav-btn text-xs px-2.5 py-1 rounded-full border border-ouro-500/40 text-bordo-800 hover:bg-ouro-400/20 transition cursor-pointer flex items-center gap-1">
+                                        <i class="fa-regular fa-star"></i>
+                                        <span>Favoritar</span>
+                                    </button>
+                                </div>
+                                <ul class="font-sans text-sm text-tinta space-y-2">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                        <span><strong>Blusas:</strong> tamanho P ou PP</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                        <span><strong>Demais peças:</strong> tamanho P, 34 ou 36</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="px-2.5 py-0.5 rounded-full bg-bordo-900/10 text-bordo-900 text-[11px] font-semibold">Blusas: P / PP</span>
+                                <span class="px-2.5 py-0.5 rounded-full bg-bordo-900/10 text-bordo-900 text-[11px] font-semibold">Peças: P / 34 / 36</span>
+                            </div>
+                        </article>
+
+                        <!-- 2. SAPATOS -->
+                        <article data-gift-cat="sapatos" class="gift-item-card bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-4 shadow-sm">
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between border-b border-ouro-500/25 pb-2.5">
+                                    <div class="flex items-center gap-2.5">
+                                        <span class="w-9 h-9 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center text-sm">
+                                            <i class="fa-solid fa-shoe-prints"></i>
+                                        </span>
+                                        <h3 class="font-royal text-base font-bold text-bordo-900 uppercase tracking-wider">Sapatos</h3>
+                                    </div>
+                                    <button onclick="toggleFavoriteGift('sapatos', this)" aria-label="Favoritar ideia Sapatos"
+                                            class="fav-btn text-xs px-2.5 py-1 rounded-full border border-ouro-500/40 text-bordo-800 hover:bg-ouro-400/20 transition cursor-pointer flex items-center gap-1">
+                                        <i class="fa-regular fa-star"></i>
+                                        <span>Favoritar</span>
+                                    </button>
+                                </div>
+                                <div class="inline-block px-3 py-1 rounded-full bg-bordo-900 text-ouro-200 font-royal text-xs font-bold tracking-wider">
+                                    Numeração: 38
+                                </div>
+                                <ul class="font-sans text-sm text-tinta grid grid-cols-2 gap-1.5">
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-diamond text-[8px] text-ouro-500"></i> Crocs</li>
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-diamond text-[8px] text-ouro-500"></i> Tênis casuais</li>
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-diamond text-[8px] text-ouro-500"></i> Sandálias</li>
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-diamond text-[8px] text-ouro-500"></i> Saltos baixos</li>
+                                    <li class="flex items-center gap-2 col-span-2"><i class="fa-solid fa-diamond text-[8px] text-ouro-500"></i> Outros</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 3. AUTOCUIDADO -->
+                        <article data-gift-cat="autocuidado" class="gift-item-card bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-3 shadow-sm md:col-span-2">
+                            <div class="flex items-center justify-between border-b border-ouro-500/25 pb-2.5">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-9 h-9 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center text-sm">
+                                        <i class="fa-solid fa-spa"></i>
+                                    </span>
+                                    <h3 class="font-royal text-base font-bold text-bordo-900 uppercase tracking-wider">Itens de Autocuidado</h3>
+                                </div>
+                                <button onclick="toggleFavoriteGift('autocuidado', this)" aria-label="Favoritar ideia Autocuidado"
+                                        class="fav-btn text-xs px-2.5 py-1 rounded-full border border-ouro-500/40 text-bordo-800 hover:bg-ouro-400/20 transition cursor-pointer flex items-center gap-1">
+                                    <i class="fa-regular fa-star"></i>
+                                    <span>Favoritar</span>
+                                </button>
+                            </div>
+                            <ul class="font-sans text-sm text-tinta space-y-2">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                    <span>Maquiagens e Itens para o cabelo</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                    <span>Perfumes / body splash / hidratante</span>
+                                </li>
+                            </ul>
+                            <div class="bg-ouro-400/15 border border-ouro-500/35 rounded-xl p-3 text-xs font-sans text-bordo-900">
+                                <strong class="font-royal uppercase tracking-wider text-bordo-800 block mb-0.5">
+                                    <i class="fa-solid fa-spray-can-sparkles mr-1 text-ouro-600"></i> Nota de Fragrância:
+                                </strong>
+                                Preferência por fragrâncias que <strong>não sejam muito doces e não sejam baunilha</strong> — gosta de <strong>florais e frutados</strong>.
+                            </div>
+                        </article>
+
+                        <!-- 4. ACESSÓRIOS -->
+                        <article data-gift-cat="acessorios" class="gift-item-card bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-3 shadow-sm">
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between border-b border-ouro-500/25 pb-2.5">
+                                    <div class="flex items-center gap-2.5">
+                                        <span class="w-9 h-9 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center text-sm">
+                                            <i class="fa-regular fa-gem"></i>
+                                        </span>
+                                        <h3 class="font-royal text-base font-bold text-bordo-900 uppercase tracking-wider">Acessórios</h3>
+                                    </div>
+                                    <button onclick="toggleFavoriteGift('acessorios', this)" aria-label="Favoritar ideia Acessórios"
+                                            class="fav-btn text-xs px-2.5 py-1 rounded-full border border-ouro-500/40 text-bordo-800 hover:bg-ouro-400/20 transition cursor-pointer flex items-center gap-1">
+                                        <i class="fa-regular fa-star"></i>
+                                        <span>Favoritar</span>
+                                    </button>
+                                </div>
+                                <span class="inline-block px-3 py-1 rounded-full bg-slate-200 text-slate-800 border border-slate-400 font-royal text-[11px] font-bold tracking-wider">
+                                    Preferência por acessórios em prata
+                                </span>
+                                <ul class="font-sans text-sm text-tinta space-y-1.5">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                        <span>Colares, brincos, anel, pulseira</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                        <span>Bolsas e Berloques</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 5. OUTROS -->
+                        <article data-gift-cat="outros" class="gift-item-card bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-3 shadow-sm">
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between border-b border-ouro-500/25 pb-2.5">
+                                    <div class="flex items-center gap-2.5">
+                                        <span class="w-9 h-9 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center text-sm">
+                                            <i class="fa-solid fa-book-open"></i>
+                                        </span>
+                                        <h3 class="font-royal text-base font-bold text-bordo-900 uppercase tracking-wider">Outros</h3>
+                                    </div>
+                                    <button onclick="toggleFavoriteGift('outros', this)" aria-label="Favoritar ideia Outros"
+                                            class="fav-btn text-xs px-2.5 py-1 rounded-full border border-ouro-500/40 text-bordo-800 hover:bg-ouro-400/20 transition cursor-pointer flex items-center gap-1">
+                                        <i class="fa-regular fa-star"></i>
+                                        <span>Favoritar</span>
+                                    </button>
+                                </div>
+                                <ul class="font-sans text-sm text-tinta space-y-2">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                        <span><strong>Livros:</strong> Romance, Distopias, Drama</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-diamond text-[8px] text-ouro-500 mt-2"></i>
+                                        <span>Pins para Crocs</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <!-- 6. ITENS TEMÁTICOS -->
+                        <article data-gift-cat="tematicos" class="gift-item-card bg-pergaminho-50/90 border border-ouro-500/40 rounded-2xl p-5 flex flex-col justify-between space-y-3 shadow-sm md:col-span-2">
+                            <div class="flex items-center justify-between border-b border-ouro-500/25 pb-2.5">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-9 h-9 rounded-xl bg-bordo-900 text-ouro-300 flex items-center justify-center text-sm">
+                                        <i class="fa-solid fa-music"></i>
+                                    </span>
+                                    <h3 class="font-royal text-base font-bold text-bordo-900 uppercase tracking-wider">Itens Temáticos</h3>
+                                </div>
+                                <button onclick="toggleFavoriteGift('tematicos', this)" aria-label="Favoritar ideia Itens Temáticos"
+                                        class="fav-btn text-xs px-2.5 py-1 rounded-full border border-ouro-500/40 text-bordo-800 hover:bg-ouro-400/20 transition cursor-pointer flex items-center gap-1">
+                                    <i class="fa-regular fa-star"></i>
+                                    <span>Favoritar</span>
+                                </button>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 font-sans text-sm text-tinta">
+                                <div class="bg-pergaminho-100 rounded-xl p-3 border border-ouro-500/25">
+                                    <span class="font-royal text-xs font-bold text-bordo-900 uppercase block mb-1">
+                                        <i class="fa-solid fa-cross text-ouro-600 mr-1"></i> Fé
+                                    </span>
+                                    <p class="text-xs">Itens católicos</p>
+                                </div>
+                                <div class="bg-pergaminho-100 rounded-xl p-3 border border-ouro-500/25">
+                                    <span class="font-royal text-xs font-bold text-bordo-900 uppercase block mb-1">
+                                        <i class="fa-solid fa-headphones text-ouro-600 mr-1"></i> Música
+                                    </span>
+                                    <p class="text-xs">Olivia Rodrigo, Justin Bieber e Zara Larsson</p>
+                                </div>
+                                <div class="bg-pergaminho-100 rounded-xl p-3 border border-ouro-500/25">
+                                    <span class="font-royal text-xs font-bold text-bordo-900 uppercase block mb-1">
+                                        <i class="fa-solid fa-film text-ouro-600 mr-1"></i> Filmes
+                                    </span>
+                                    <p class="text-xs">Disney, The Hunger Games e Mamma Mia</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONFIRMAÇÃO DE PRESENÇA -->
+        <section id="cap-presenca" class="scroll-mt-8 chapter-reveal">
+            <div class="illuminated-page rounded-3xl p-4 sm:p-8 overflow-visible">
+                <div class="border border-ouro-500/35 rounded-2xl px-5 py-8 sm:px-9 sm:py-10 space-y-6 overflow-visible">
+                    <div class="text-center space-y-2 max-w-lg mx-auto overflow-visible">
+                        <h2 class="font-script text-5xl sm:text-6xl gold-shimmer-text">Confirme sua Presença</h2>
+                        <p class="font-serif italic text-lg text-tinta">
+                            Preencha seus dados abaixo para registrar sua presença
+                        </p>
+                    </div>
+
+                    <form id="rsvp-smart-form" onsubmit="submitRSVPAndGeneratePass(event)" class="max-w-lg mx-auto space-y-4">
+                        <div>
+                            <label for="rsvp-name" class="block font-sans text-xs uppercase tracking-wider text-bordo-900 font-bold mb-1.5">
+                                Nome Completo *
+                            </label>
+                            <input type="text" id="rsvp-name" required placeholder="Digite seu nome completo"
+                                   class="w-full px-4 py-3 rounded-xl bg-pergaminho-50 border border-ouro-500/50 text-tinta placeholder-tinta/40 focus:outline-none focus:ring-2 focus:ring-ouro-400 font-sans text-sm">
+                        </div>
+
+                        <div>
+                            <label for="rsvp-status" class="block font-sans text-xs uppercase tracking-wider text-bordo-900 font-bold mb-1.5">
+                                Confirmação
+                            </label>
+                            <select id="rsvp-status"
+                                    class="w-full px-4 py-3 rounded-xl bg-pergaminho-50 border border-ouro-500/50 text-tinta focus:outline-none focus:ring-2 focus:ring-ouro-400 font-sans text-sm">
+                                <option value="Sim, estarei presente">Sim, estarei presente</option>
+                                <option value="Não poderei ir">Não poderei ir</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="rsvp-note" class="block font-sans text-xs uppercase tracking-wider text-bordo-900 font-bold mb-1.5">
+                                Escreva uma mensagem para a Malu
+                            </label>
+                            <textarea id="rsvp-note" rows="3" placeholder="Escreva uma mensagem para a Malu..."
+                                      class="w-full px-4 py-3 rounded-xl bg-pergaminho-50 border border-ouro-500/50 text-tinta placeholder-tinta/40 focus:outline-none focus:ring-2 focus:ring-ouro-400 font-sans text-sm"></textarea>
+                        </div>
+
+                        <div class="pt-2">
+                            <button type="submit" id="rsvp-submit-btn"
+                                    class="w-full py-3.5 px-5 rounded-xl bg-bordo-900 hover:bg-bordo-800 text-ouro-200 font-sans text-xs tracking-[0.16em] uppercase font-bold border border-ouro-400 shadow-lg transition cursor-pointer flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-check-double"></i>
+                                <span>Confirmar Presença</span>
+                            </button>
+                        </div>
+                    </form>
+
+                   <div id="royal-pass-container" class="hidden max-w-lg mx-auto pt-4">
+                        <div class="rounded-2xl p-1 bg-gradient-to-r from-ouro-200 via-ouro-400 to-ouro-500 shadow-2xl">
+                            <div class="rounded-xl bg-bordo-950 text-pergaminho-100 p-5 sm:p-6 relative overflow-hidden">
+                                <!-- Recortes laterais estilo bilhete -->
+                                <div class="absolute top-1/2 -left-3 w-6 h-6 rounded-full bg-pergaminho-100 -translate-y-1/2"></div>
+                                <div class="absolute top-1/2 -right-3 w-6 h-6 rounded-full bg-pergaminho-100 -translate-y-1/2"></div>
+
+                                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-dashed border-ouro-400/40 pb-4">
+                                    <div class="text-center sm:text-left space-y-1">
+                                        <span class="font-sans text-[10px] tracking-[0.25em] uppercase text-ouro-300 font-semibold block">
+                                            Confirmação Registrada • 15 Anos
+                                        </span>
+                                        <h3 id="pass-guest-name" class="font-sans text-xl sm:text-2xl font-bold text-ouro-100"></h3>
+                                        <p id="pass-guest-details" class="font-sans text-xs font-semibold uppercase tracking-wider text-ouro-300"></p>
+                                        <p id="feedback-message" class="font-serif italic text-base text-pergaminho-100/90 leading-snug pt-1"></p>
+                                    </div>
+
+                                    <!-- Selo dourado no lugar do QR Code -->
+                                    <div class="w-16 h-16 rounded-xl bg-bordo-900/90 border border-ouro-400/70 flex flex-col items-center justify-center shrink-0 shadow-inner">
+                                        <i id="feedback-icon" class="fa-solid fa-crown text-ouro-300 text-xl"></i>
+                                        <span class="font-royal text-[9px] tracking-widest uppercase text-ouro-200 mt-1">M • XV</span>
+                                    </div>
+                                </div>
+
+                                <div class="pt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] font-sans font-medium text-ouro-300">
+                                    <span>19/02/2027 • 20:30</span>
+                                    <span>Maison Givanchyr</span>
+                                    <span class="text-ouro-200 font-semibold">Com carinho, Malu</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RODAPÉ -->
+        <footer class="text-center pt-2 pb-6 space-y-1 overflow-visible">
+            <p class="font-script text-4xl gold-shimmer-light">Malu • 15 Anos</p>
+            <p class="font-sans text-[11px] tracking-[0.25em] uppercase text-ouro-300/75">
+                19 de Fevereiro de 2027 • Maison Givanchyr
+            </p>
+        </footer>
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div id="photo-lightbox" onclick="closeLightbox()"
+         class="fixed inset-0 z-50 hidden bg-bordo-950/95 backdrop-blur-md flex flex-col items-center justify-center p-4">
+        <button onclick="closeLightbox()" aria-label="Fechar ampliação"
+                class="absolute top-5 right-5 w-10 h-10 rounded-full crystal-dock text-ouro-200 flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+        <div onclick="event.stopPropagation()" class="max-w-lg w-full rounded-2xl p-2 bg-gradient-to-br from-ouro-200 via-ouro-400 to-ouro-600 shadow-2xl">
+            <img id="lightbox-img" src="" alt="Ampliação Ensaio Malu" class="w-full max-h-[80vh] object-contain rounded-xl bg-bordo-950">
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="royal-toast" class="fixed top-6 left-1/2 -translate-x-1/2 z-50 hidden">
+        <div class="crystal-dock px-5 py-3 rounded-full text-ouro-100 font-sans text-xs font-medium shadow-2xl flex items-center gap-2.5">
+            <i class="fa-solid fa-sparkles text-ouro-300"></i>
+            <span id="royal-toast-msg"></span>
+        </div>
+    </div>
+
+    <!-- Seu JavaScript separado -->
+    <script src="script.js"></script>
+</body>
+</html>
