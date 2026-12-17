@@ -148,7 +148,7 @@ function restoreFavoriteGifts() {
    6. CONFIRMAÇÃO DE PRESENÇA: GOOGLE SHEETS + BILHETE DE FEEDBACK
 ------------------------------------------------------------------- */
 // Cole aqui a URL do seu Web App do Google Apps Script para salvar direto no Google Sheets:
-const GOOGLE_SHEETS_WEBAPP_URL = "";
+const GOOGLE_SHEETS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbx8Z9EvK291Oxuw4FZDa_pZf9RsQbltx_ccMj-IdRocCwgoPefb84KjJAQrUx-Ck58I/exec";
 
 async function submitRSVPAndGeneratePass(e) {
     e.preventDefault();
