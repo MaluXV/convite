@@ -81,7 +81,7 @@ function closeLightbox() {
 ------------------------------------------------------------------- */
 function copyVenueName() {
     const tempInput = document.createElement('input');
-    tempInput.value = 'Maison Givanchyr';
+    tempInput.value = 'Maison Givanchyr - SMPW, Park Way Q. 5 Conjunto 6, Chácara 7 - Águas Claras - DF';
     document.body.appendChild(tempInput);
     tempInput.select();
     document.execCommand('copy');
